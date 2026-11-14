@@ -75,6 +75,8 @@ The technologies used vary by project; this is a summary of tools present in my 
 
 [Personal website](https://jayjaytgg.vercel.app/) · [TGG HUB](https://tgg-hub.vercel.app/) · [X](https://x.com/JAYJAYTGG) · [Telegram](https://t.me/JAYVORTEX_WEB3) · [Email](mailto:kidjayjaytgg@gmail.com)
 
+I am me
+
 ## Profile views
 
 [![Profile hits](https://hits.sh/github.com/JJTGG.svg?style=flat-square&label=profile%20hits&color=808080)](https://hits.sh/github.com/JJTGG/)
