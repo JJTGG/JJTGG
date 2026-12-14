@@ -1,80 +1,84 @@
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="JAYJAYTGG — Independent Software Developer and Product Builder" width="100%" />
+</div>
+
+<p align="center">
+  <a href="https://jayjaytgg.vercel.app/">Personal Website</a> ·
+  <a href="https://tgg-hub.vercel.app/">TGG HUB</a> ·
+  <a href="https://github.com/JJTGG?tab=repositories">All Repositories</a>
+</p>
+
 # JAYJAYTGG
 
-Independent software developer building products, platforms, and systems under the TGG HUB ecosystem.
+Independent software developer and product builder.
 
-My work spans product engineering, application interfaces, backend systems, authentication, persistent data, and deployment. I build around problems and systems I choose to explore, and I aim to keep a clear distinction between what is implemented, what is experimental, and what is still planned.
-
-**[Personal website](https://jayjaytgg.vercel.app/) · [TGG HUB](https://tgg-hub.vercel.app/) · [All repositories](https://github.com/JJTGG?tab=repositories)**
+I design and build software products, platforms, and infrastructure systems. My work spans application development, backend systems, developer tooling, and product architecture. I work independently and prioritize clear engineering, useful outcomes, and verifiable progress over inflated claims.
 
 ## TGG HUB
 
-TGG HUB is an ecosystem layer for independent products, tools, and experiments built under TGG. Projects retain their own purpose, codebase, architecture, and development lifecycle; the Hub connects them under a shared direction without forcing them into one application.
+**Independent by design. Connected by purpose.**
 
-**Different projects. Shared direction.**
+TGG HUB — The Good Guy — is the umbrella ecosystem for my independent software projects and products. Each project retains its own purpose, architecture, codebase, and lifecycle while contributing to a broader connected ecosystem.
 
-[Visit TGG HUB](https://tgg-hub.vercel.app/) · [TGG HUB repository](https://github.com/JJTGG/tgg-hub)
+[Visit TGG HUB](https://tgg-hub.vercel.app/)
 
-## Selected work
+## Selected projects
 
-### [AI Arena](https://github.com/JJTGG/ai-arena)
+<div align="center">
+  <img src="assets/featured-projects.svg" alt="Featured projects: NEXVARIN, Meayu, BuildTrace, and Agoré" width="100%" />
+</div>
 
-A multi-model AI workspace for comparing responses to the same task in one place.
+### Current initiatives
 
-[Open the application](https://ai-arena-red.vercel.app/) · [Source code](https://github.com/JJTGG/ai-arena)
+- **[NEXVARIN](https://github.com/JJTGG/NEXVARIN)** — Infrastructure engineering project focused on build and deployment automation, execution architecture, and operational foundations.
+- **[Meayu](https://github.com/JJTGG/meayu)** — An extensible platform for building, powering, managing, and delivering personalized digital experiences. Its direction includes reusable experience capabilities, APIs and SDKs, multi-channel delivery, and provider-isolated AI.
+- **[BuildTrace](https://github.com/JJTGG/BuildTrace)** — An open-source project exploring a global, multi-recipient support platform, with recipient verification and one-time and recurring contributions.
+- **[ClutchTopUp](https://github.com/JJTGG/clutchtopup)** — A commercial top-up platform being designed for a broader global market, spanning gaming and other digital top-up categories.
 
-### [Trading Tools](https://github.com/JJTGG/trading-tools)
+These initiatives are at different stages of development. Their inclusion does not imply that every planned capability is implemented or production-ready.
 
-A trading decision-support workspace focused on market context, calculations, risk planning, and trade review. It is not a trade execution platform.
+### Other projects and builds
 
-[Open the application](https://trading-tools-xi.vercel.app/) · [Source code](https://github.com/JJTGG/trading-tools)
-
-### [Agoré](https://github.com/JJTGG/Agore)
-
-A social platform in pre-release development, designed around profiles, public conversations, social connections, discovery, and messaging. Planned scope should not be read as a guarantee that every feature is complete or production-ready.
-
-[Open the application](https://agore.vercel.app/) · [Source code](https://github.com/JJTGG/Agore)
-
-## Selected web builds
-
-### [AUREN](https://github.com/JJTGG/auren-store)
-
-A responsive fashion and lifestyle storefront with a product catalogue, search, category filtering, product pages, and direct WhatsApp ordering.
-
-[Live demo](https://auren-store-delta.vercel.app/) · [Source code](https://github.com/JJTGG/auren-store)
-
-### [Alder Grove Schools](https://github.com/JJTGG/alder-grove-schools)
-
-A fictional school website concept demonstrating a responsive, multi-page education website. This is a portfolio demo, not an operating school.
-
-[Live demo](https://alder-grove-schools.vercel.app/) · [Source code](https://github.com/JJTGG/alder-grove-schools)
-
-## Work in development
-
-- **[Craftmish](https://github.com/JJTGG/craftmish)** — a learning and skill-development product undergoing a broader rethink of its product experience and technical foundations.
-- **[NEXVARIN](https://github.com/JJTGG/NEXVARIN)** — an infrastructure engineering initiative currently at the architecture and implementation-preparation stage. Production infrastructure has not been established.
-
-These projects are presented as work in progress, not as finished products.
+- **[AI Arena](https://github.com/JJTGG/ai-arena)** — A multi-model AI workspace for comparing model responses. [Open application](https://ai-arena-red.vercel.app/).
+- **[Agoré](https://github.com/JJTGG/Agore)** — A social platform built around profiles, public conversations, social connections, discovery, and messaging. [Open application](https://agore.vercel.app/).
+- **[Trading Tools](https://github.com/JJTGG/trading-tools)** — A trading decision-support workspace for market context, calculations, risk planning, and trade review. It is not a trade execution platform. [Open application](https://trading-tools-xi.vercel.app/).
+- **[AUREN](https://github.com/JJTGG/auren-store)** — A fashion and lifestyle storefront concept. [Open application](https://auren-store-delta.vercel.app/).
+- **[Alder Grove Schools](https://github.com/JJTGG/alder-grove-schools)** — A fictional school website concept demonstrating a responsive, multi-page education website. [Open application](https://alder-grove-schools.vercel.app/).
+- **[Craftmish](https://github.com/JJTGG/craftmish)** — A learning and skill-development product undergoing product and technical reconsideration.
 
 ## Technical areas
 
-- **Application development:** Next.js, React, TypeScript, JavaScript, Vite, Tailwind CSS
-- **Backend and data:** PostgreSQL, Neon, Supabase, server-side application routes, persistent data, and request validation
-- **Authentication:** Better Auth and Supabase Auth
-- **Delivery and operations:** Vercel and GitHub Actions
+<p>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0B1B30?style=flat&logo=javascript&logoColor=F7DF1E" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0B1B30?style=flat&logo=typescript&logoColor=3178C6" />
+  <img alt="React" src="https://img.shields.io/badge/React-0B1B30?style=flat&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0B1B30?style=flat&logo=nextdotjs&logoColor=FFFFFF" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-0B1B30?style=flat&logo=go&logoColor=00ADD8" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-0B1B30?style=flat&logo=python&logoColor=3776AB" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0B1B30?style=flat&logo=postgresql&logoColor=4169E1" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-0B1B30?style=flat&logo=supabase&logoColor=3FCF8E" />
+  <img alt="Neon" src="https://img.shields.io/badge/Neon-0B1B30?style=flat&logo=neon&logoColor=00E599" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-0B1B30?style=flat&logo=tailwindcss&logoColor=06B6D4" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-0B1B30?style=flat&logo=git&logoColor=F05032" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0B1B30?style=flat&logo=vercel&logoColor=FFFFFF" />
+</p>
 
-The technologies used vary by project; this is a summary of tools present in my work, not a claim that every project uses the entire stack.
+My work covers frontend and backend development, relational data systems, authentication, application architecture, version control, and deployment. The technologies used vary by project; this is a summary of tools across my work, not a claim that every project uses the entire stack.
 
 ## Engineering principles
 
-- Keep product boundaries and system responsibilities explicit.
-- Treat authentication, authorization, validation, and data access as engineering requirements—not decorative features.
-- Prefer useful, verifiable implementation over inflated feature claims.
-- Let each project evolve according to its purpose instead of forcing every idea into one codebase.
+- **Solve real problems.** Start with the problem and its constraints, not a technology looking for a use case.
+- **Keep boundaries explicit.** Separate responsibilities, services, products, and trust boundaries.
+- **Prefer verifiable progress.** Distinguish implemented functionality from proposals, experiments, and future plans.
+- **Design for evolution.** Avoid unnecessary coupling and preserve room for systems to grow.
+- **Value independence.** Build systems that preserve user and developer choice and avoid unnecessary lock-in.
 
 ## Elsewhere
 
-[Personal website](https://jayjaytgg.vercel.app/) · [TGG HUB](https://tgg-hub.vercel.app/) · [X](https://x.com/JAYJAYTGG) · [Telegram](https://t.me/JAYVORTEX_WEB3) · [Email](mailto:kidjayjaytgg@gmail.com)
+[Personal Website](https://jayjaytgg.vercel.app/) · [TGG HUB](https://tgg-hub.vercel.app/) · [X](https://x.com/JAYJAYTGG) · [Telegram](https://t.me/JAYVORTEX_WEB3)
 
-## Profile views
+---
 
-[![Profile hits](https://hits.sh/github.com/JJTGG.svg?style=flat-square&label=profile%20hits&color=808080)](https://hits.sh/github.com/JJTGG/)
+<p align="center">
+  <sub>Building independently. Connecting intentionally.</sub>
+</p>
