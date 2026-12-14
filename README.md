@@ -18,7 +18,7 @@ I design and build software products, platforms, and infrastructure systems. My 
 
 **Independent by design. Connected by purpose.**
 
-TGG HUB — The Good Guy — is the umbrella ecosystem for my independent software projects and products. Each project retains its own purpose, architecture, codebase, and lifecycle while contributing to a broader connected ecosystem.
+TGG HUB — is the umbrella ecosystem for my independent software projects and products. Each project retains its own purpose, architecture, codebase, and lifecycle while contributing to a broader connected ecosystem.
 
 [Visit TGG HUB](https://tgg-hub.vercel.app/)
 
