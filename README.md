@@ -65,6 +65,14 @@ These initiatives are at different stages of development. Their inclusion does n
 
 My work covers frontend and backend development, relational data systems, authentication, application architecture, version control, and deployment. The technologies used vary by project; this is a summary of tools across my work, not a claim that every project uses the entire stack.
 
+## Contribution activity
+
+<p align="center">
+  <img src="https://github.pumbas.net/api/contributions/JJTGG?colour=4DA3FF&amp;bgColour=0B1B30&amp;days=365" alt="GitHub contribution activity for JAYJAYTGG over the past year" width="100%" />
+</p>
+
+This graph is generated from GitHub contribution data and shows the recent activity trend. Availability depends on the external graph service.
+
 ## Engineering principles
 
 - **Solve real problems.** Start with the problem and its constraints, not a technology looking for a use case.
