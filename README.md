@@ -67,11 +67,12 @@ My work covers frontend and backend development, relational data systems, authen
 
 ## Contribution activity
 
-<p align="center">
-  <img src="https://github.pumbas.net/api/contributions/JJTGG?colour=4DA3FF&amp;bgColour=0B1B30&amp;days=365" alt="GitHub contribution activity for JAYJAYTGG over the past year" width="100%" />
-</p>
+<div align="center">
+  <img src="https://github.pumbas.net/api/contributions/JJTGG?colour=00FF9C&amp;bgColour=07111F&amp;days=365" alt="High-contrast GitHub contribution activity for JAYJAYTGG over the past year" width="100%" />
+  <p><strong>365 days of contribution activity</strong></p>
+</div>
 
-This graph is generated from GitHub contribution data and shows the recent activity trend. Availability depends on the external graph service.
+The graph is generated from GitHub contribution data. Its visibility and availability depend on the external graph service.
 
 ## Engineering principles
 
