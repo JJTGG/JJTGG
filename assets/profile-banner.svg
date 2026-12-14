@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">JAYJAYTGG — Independent Software Developer</title>
+<desc id="desc">A dark navy technical banner with blue geometric network lines and the JAYJAYTGG identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b1d35"/><stop offset="1" stop-color="#102b50"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42a5ff"/><stop offset="1" stop-color="#79d0ff"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8abfff" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#1674d2" stop-opacity=".28"/><stop offset="1" stop-color="#1674d2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="1010" cy="145" r="260" fill="url(#glow)"/>
+<g fill="none" stroke="#55aaff" stroke-opacity=".34" stroke-width="1.5">
+<path d="M760 0L900 90 1030 40 1200 135M820 360L930 250 1080 300 1200 220M900 90L930 250M1030 40L1080 300M900 90L1080 300"/>
+<path d="M760 0L820 360M1030 40L1200 135M930 250L1200 220"/>
+</g>
+<g fill="#70c4ff"><circle cx="900" cy="90" r="4"/><circle cx="1030" cy="40" r="4"/><circle cx="930" cy="250" r="4"/><circle cx="1080" cy="300" r="4"/><circle cx="820" cy="360" r="4"/></g>
+<rect x="72" y="66" width="5" height="224" rx="2.5" fill="url(#accent)"/>
+<text x="108" y="145" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="1">JAYJAYTGG</text>
+<text x="111" y="194" fill="#a9c9ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="500">Independent Software Developer &amp; Product Builder</text>
+<path d="M111 226H420" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<text x="111" y="267" fill="#d6e7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2">PRODUCTS · PLATFORMS · INFRASTRUCTURE</text>
+<text x="1128" y="320" text-anchor="end" fill="#8fb8e3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">TGG HUB ECOSYSTEM</text>
+</svg>
