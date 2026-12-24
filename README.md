@@ -71,6 +71,10 @@ My work covers frontend and backend development, relational data systems, authen
   <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=JJTGG&amp;theme=neon&amp;stats=true&amp;width=1400&amp;height=800" alt="Large isometric GitHub contribution activity graph for JAYJAYTGG, with contribution statistics" width="100%" />
 </div>
 
+### 2026 Engineering Retrospective
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JJTGG&theme=0)](https://git-wrapped.com/profiles/JJTGG)
+
 ## Engineering principles
 
 - **Solve real problems.** Start with the problem and its constraints, not a technology looking for a use case.
