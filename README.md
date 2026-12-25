@@ -73,6 +73,8 @@ My work covers frontend and backend development, relational data systems, authen
 
 ### 2026 Engineering Retrospective
 
+A third-party retrospective of my GitHub contribution activity. The card reflects the provider's metrics and may update over time.
+
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JJTGG&theme=0)](https://git-wrapped.com/profiles/JJTGG)
 
 ## Engineering principles
