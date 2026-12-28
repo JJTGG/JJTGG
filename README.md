@@ -3,48 +3,49 @@
 </div>
 
 <p align="center">
-  <a href="https://jayjaytgg.vercel.app/">Personal Website</a> ·
+  <a href="https://jayjaytgg.vercel.app/">Portfolio</a> ·
   <a href="https://tgg-hub.vercel.app/">TGG HUB</a> ·
-  <a href="https://github.com/JJTGG?tab=repositories">All Repositories</a>
+  <a href="https://github.com/JJTGG?tab=repositories">Repositories</a>
 </p>
 
 # JAYJAYTGG
 
-Independent software developer and product builder.
+Independent software developer and product builder working across web applications, backend systems, developer tools, AI platforms, and infrastructure.
 
-I design and build software products, platforms, and infrastructure systems. My work spans application development, backend systems, developer tooling, and product architecture. I work independently and prioritize clear engineering, useful outcomes, and verifiable progress over inflated claims.
+I build products with independent identities, well-defined boundaries, and the ability to evolve without being forced into a single codebase. I care about ownership, interoperability, privacy, and engineering progress that can be demonstrated rather than merely claimed.
 
 ## TGG HUB
 
 **Independent by design. Connected by purpose.**
 
-TGG HUB — is the umbrella ecosystem for my independent software projects and products. Each project retains its own purpose, architecture, codebase, and lifecycle while contributing to a broader connected ecosystem.
+[TGG HUB](https://tgg-hub.vercel.app/) is the ecosystem behind my independent products, platforms, and infrastructure projects. Each project retains its own purpose, identity, architecture, repository, and development lifecycle. Shared capabilities and integrations are introduced where they serve a real need.
 
-[Visit TGG HUB](https://tgg-hub.vercel.app/)
+## Current focus
 
-## Selected projects
+| Project | Direction | Stage |
+| --- | --- | --- |
+| **[ClutchTopUp](https://github.com/JJTGG/clutchtopup)** | Global digital top-ups across airtime, data, utilities, and gaming. | First usable release in development |
+| **[NEXVARIN](https://github.com/JJTGG/NEXVARIN)** | Independently operated infrastructure, starting with build and deployment automation. | Engine implementation and integration |
+| **[TGG HUB](https://github.com/JJTGG/tgg-hub)** | Public ecosystem presence, project discovery, and shared organizational capabilities. | Platform development |
 
-<div align="center">
-  <img src="assets/featured-projects.svg" alt="Featured projects: NEXVARIN, Meayu, BuildTrace, and Agoré" width="100%" />
-</div>
+## Product portfolio
 
-### Current initiatives
+- **[Agoré](https://github.com/JJTGG/Agore)** — A social platform centered on people, conversations, discovery, and messaging. [Open the application](https://agore.vercel.app/).
+- **[AI Arena](https://github.com/JJTGG/ai-arena)** — A multi-model AI comparison workspace. The current foundation supports bring-your-own-key access to OpenAI and Gemini. [Open the application](https://ai-arena-red.vercel.app/).
+- **[Meayu](https://github.com/JJTGG/meayu)** — An extensible platform for creating and delivering personalized digital experiences, with an API-first platform direction.
+- **[CV Studio](https://github.com/JJTGG/cv-generator)** — A browser-based CV workspace with local document management, live previews, templates, and PDF export through the browser.
+- **[Trading Tools](https://github.com/JJTGG/trading-tools)** — A decision-support workspace for market context, calculations, risk planning, and review; not a trade-execution platform. [Open the application](https://trading-tools-xi.vercel.app/).
 
-- **[NEXVARIN](https://github.com/JJTGG/NEXVARIN)** — Infrastructure engineering project focused on build and deployment automation, execution architecture, and operational foundations.
-- **[Meayu](https://github.com/JJTGG/meayu)** — An extensible platform for building, powering, managing, and delivering personalized digital experiences. Its direction includes reusable experience capabilities, APIs and SDKs, multi-channel delivery, and provider-isolated AI.
-- **[BuildTrace](https://github.com/JJTGG/BuildTrace)** — An open-source project exploring a global, multi-recipient support platform, with recipient verification and one-time and recurring contributions.
-- **[ClutchTopUp](https://github.com/JJTGG/clutchtopup)** — A commercial top-up platform being designed for a broader global market, spanning gaming and other digital top-up categories.
+## Infrastructure, developer tools & research
 
-These initiatives are at different stages of development. Their inclusion does not imply that every planned capability is implemented or production-ready.
+- **[LINKSPAN](https://github.com/JJTGG/LINKSPAN)** — Universal integration and orchestration infrastructure for connecting services and coordinating cross-platform operations. Initial implementation.
+- **[BuildTrace](https://github.com/JJTGG/BuildTrace)** — An open-source, offline-first project-memory and continuity platform for preserving decisions, experiments, evidence, and resume context. Pre-implementation.
+- **[Self-Updating System](https://github.com/JJTGG/self-updating-system)** — A deterministic JSON update and recovery engine that does not require an LLM, paid API, or third-party runtime dependency. Development release v0.2.0.
+- **[Testing Ground](https://github.com/JJTGG/testing-ground)** — A reusable environment for controlled technology experiments, real-world validation, and preserving results. Early development.
 
-### Other projects and builds
+Other concepts, demos, and ongoing builds can be found in my [public repositories](https://github.com/JJTGG?tab=repositories).
 
-- **[AI Arena](https://github.com/JJTGG/ai-arena)** — A multi-model AI workspace for comparing model responses. [Open application](https://ai-arena-red.vercel.app/).
-- **[Agoré](https://github.com/JJTGG/Agore)** — A social platform built around profiles, public conversations, social connections, discovery, and messaging. [Open application](https://agore.vercel.app/).
-- **[Trading Tools](https://github.com/JJTGG/trading-tools)** — A trading decision-support workspace for market context, calculations, risk planning, and trade review. It is not a trade execution platform. [Open application](https://trading-tools-xi.vercel.app/).
-- **[AUREN](https://github.com/JJTGG/auren-store)** — A fashion and lifestyle storefront concept. [Open application](https://auren-store-delta.vercel.app/).
-- **[Alder Grove Schools](https://github.com/JJTGG/alder-grove-schools)** — A fictional school website concept demonstrating a responsive, multi-page education website. [Open application](https://alder-grove-schools.vercel.app/).
-- **[Craftmish](https://github.com/JJTGG/craftmish)** — A learning and skill-development product undergoing product and technical reconsideration.
+Projects are at different stages. A public deployment or repository does not necessarily establish feature completeness, operational maturity, or production readiness.
 
 ## Technical areas
 
@@ -63,7 +64,11 @@ These initiatives are at different stages of development. Their inclusion does n
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0B1B30?style=flat&logo=vercel&logoColor=FFFFFF" />
 </p>
 
-My work covers frontend and backend development, relational data systems, authentication, application architecture, version control, and deployment. The technologies used vary by project; this is a summary of tools across my work, not a claim that every project uses the entire stack.
+- **Applications:** frontend and backend development, responsive interfaces, APIs, and authentication.
+- **Systems:** relational databases, build and deployment automation, infrastructure, and reliability.
+- **AI and tooling:** multi-provider applications, integration design, deterministic automation, and developer experience.
+
+I choose technology based on the problem, constraints, and intended lifecycle rather than forcing every project onto the same stack.
 
 ## Contribution activity
 
@@ -79,11 +84,12 @@ A third-party retrospective of my GitHub contribution activity. The card reflect
 
 ## Engineering principles
 
-- **Solve real problems.** Start with the problem and its constraints, not a technology looking for a use case.
-- **Keep boundaries explicit.** Separate responsibilities, services, products, and trust boundaries.
-- **Prefer verifiable progress.** Distinguish implemented functionality from proposals, experiments, and future plans.
-- **Design for evolution.** Avoid unnecessary coupling and preserve room for systems to grow.
-- **Value independence.** Build systems that preserve user and developer choice and avoid unnecessary lock-in.
+- **Solve real problems.** Start with purpose and constraints.
+- **Keep boundaries explicit.** Independent components should have clear responsibilities and contracts.
+- **Validate before claiming completion.** Distinguish implemented, tested, planned, and experimental capabilities.
+- **Build for ownership.** Reduce unnecessary dependencies and lock-in where practical.
+- **Preserve continuity.** Document decisions, evidence, and unresolved work so projects can be resumed and maintained.
+- **Design for evolution.** Connect systems intentionally without sacrificing their independence.
 
 ## Elsewhere
 
