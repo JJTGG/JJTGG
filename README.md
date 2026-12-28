@@ -28,6 +28,18 @@ I build products with independent identities, well-defined boundaries, and the a
 | **[NEXVARIN](https://github.com/JJTGG/NEXVARIN)** | Independently operated infrastructure, starting with build and deployment automation. | Engine implementation and integration |
 | **[TGG HUB](https://github.com/JJTGG/tgg-hub)** | Public ecosystem presence, project discovery, and shared organizational capabilities. | Platform development |
 
+## Project showcase
+
+Actual screenshots from publicly deployed project interfaces, captured on December 28, 2026. These are snapshots of the versions available at the time, not mockups or claims about unreleased features.
+
+| [ClutchTopUp](https://clutchtopup.vercel.app/) | [TGG HUB](https://tgg-hub.vercel.app/) |
+| :---: | :---: |
+| ![ClutchTopUp's earlier gaming-first public homepage](assets/clutchtopup-gaming.jpg) | ![TGG HUB public ecosystem homepage](assets/tgg-hub-public.jpg) |
+| Existing gaming-first deployment; the broader top-up platform is in development. | Public ecosystem homepage. |
+| **[AI Arena](https://ai-arena-red.vercel.app/arena)** | **[Agoré](https://agore.vercel.app/)** |
+| ![AI Arena's bring-your-own-key comparison workspace before connecting providers](assets/ai-arena-workspace.jpg) | ![Agoré public landing page](assets/agore-public.jpg) |
+| BYOK comparison workspace before connecting providers. | Signed-out public landing page. |
+
 ## Product portfolio
 
 - **[Agoré](https://github.com/JJTGG/Agore)** — A social platform centered on people, conversations, discovery, and messaging. [Open the application](https://agore.vercel.app/).
