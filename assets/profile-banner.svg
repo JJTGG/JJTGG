@@ -1,23 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">JAYJAYTGG — Independent Software Developer</title>
-<desc id="desc">A dark navy technical banner with blue geometric network lines and the JAYJAYTGG identity.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b1d35"/><stop offset="1" stop-color="#102b50"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42a5ff"/><stop offset="1" stop-color="#79d0ff"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8abfff" stroke-opacity=".08" stroke-width="1"/></pattern>
-  <radialGradient id="glow"><stop stop-color="#1674d2" stop-opacity=".28"/><stop offset="1" stop-color="#1674d2" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-<circle cx="1010" cy="145" r="260" fill="url(#glow)"/>
-<g fill="none" stroke="#55aaff" stroke-opacity=".34" stroke-width="1.5">
-<path d="M760 0L900 90 1030 40 1200 135M820 360L930 250 1080 300 1200 220M900 90L930 250M1030 40L1080 300M900 90L1080 300"/>
-<path d="M760 0L820 360M1030 40L1200 135M930 250L1200 220"/>
-</g>
-<g fill="#70c4ff"><circle cx="900" cy="90" r="4"/><circle cx="1030" cy="40" r="4"/><circle cx="930" cy="250" r="4"/><circle cx="1080" cy="300" r="4"/><circle cx="820" cy="360" r="4"/></g>
-<rect x="72" y="66" width="5" height="224" rx="2.5" fill="url(#accent)"/>
-<text x="108" y="145" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="1">JAYJAYTGG</text>
-<text x="111" y="194" fill="#a9c9ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="500">Independent Software Developer &amp; Product Builder</text>
-<path d="M111 226H420" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-<text x="111" y="267" fill="#d6e7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2">PRODUCTS · PLATFORMS · INFRASTRUCTURE</text>
-<text x="1128" y="320" text-anchor="end" fill="#8fb8e3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">TGG HUB ECOSYSTEM</text>
+  <title id="title">JAYJAYTGG — Independent software developer and product builder</title>
+  <desc id="desc">A graphite and cobalt editorial banner with an abstract architectural composition of independent, connected modules.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="360" rx="15"/></clipPath>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16171A"/><stop offset="1" stop-color="#101114"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7297FF"/><stop offset="1" stop-color="#375CE2"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#ink)"/>
+    <!-- Architectural field: deliberately separate from the wordmark. -->
+    <path d="M754 0H1200V360H674Z" fill="#1B1E26"/>
+    <path d="M754 0H1200V360H674Z" fill="none" stroke="#333841"/>
+    <g stroke="#363A43" stroke-width="1" fill="none" opacity=".65">
+      <path d="M806 0L726 360M897 0L817 360M988 0L908 360M1079 0L999 360M1170 0L1090 360"/>
+      <path d="M736 82H1200M716 174H1200M696 266H1200"/>
+    </g>
+    <!-- An open assembly: modules share a common geometry without collapsing into one. -->
+    <g stroke-linejoin="round">
+      <path d="M749 286L927 184L1165 304L1065 360H875Z" fill="#101219" opacity=".72"/>
+      <path d="M768 282L884 215L982 270L866 337Z" fill="#303745" stroke="#596474"/>
+      <path d="M768 282L866 337V353L768 298Z" fill="#232831" stroke="#434955"/>
+      <path d="M866 337L982 270V286L866 353Z" fill="#181B22" stroke="#434955"/>
+      <path d="M846 201L958 136L1031 178L919 243Z" fill="#E6E7E1" stroke="#F5F4EC"/>
+      <path d="M846 201L919 243V305L846 263Z" fill="#B6B9B9" stroke="#E6E7E1"/>
+      <path d="M919 243L1031 178V240L919 305Z" fill="#737C8D" stroke="#A8AEBA"/>
+      <path d="M958 136L958 97L1040 49L1119 95L1038 142Z" fill="url(#blue)" stroke="#9CB4FF"/>
+      <path d="M958 97L1038 142V205L958 159Z" fill="#4B6EE7" stroke="#7F9BFA"/>
+      <path d="M1038 142L1119 95V158L1038 205Z" fill="#253FA5" stroke="#7896FC"/>
+      <path d="M1035 256L1102 217L1154 247L1087 286Z" fill="#7297FF" stroke="#9CB4FF"/>
+      <path d="M1035 256L1087 286V323L1035 293Z" fill="#4263D4" stroke="#7896FC"/>
+      <path d="M1087 286L1154 247V284L1087 323Z" fill="#263B95" stroke="#627FE2"/>
+      <path d="M791 147L835 121L873 143L829 169Z" fill="#252B36" stroke="#7085B1" stroke-width="1.5"/>
+      <path d="M791 147L829 169V211L791 189ZM829 169L873 143V185L829 211Z" fill="#1E222C" stroke="#7085B1" stroke-width="1.5"/>
+      <path d="M829 211L846 201M1031 240L1035 256" stroke="#83A0FF" stroke-width="2" stroke-dasharray="4 6" fill="none"/>
+    </g>
+    <path d="M739 27H1173V333" fill="none" stroke="#535967" stroke-width="1"/>
+    <path d="M739 27H793M1173 279V333" fill="none" stroke="#7297FF" stroke-width="2"/>
+    <!-- Text and accent rail -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="61" y="52" width="48" height="5" rx="2.5" fill="#7297FF"/>
+      <text x="60" y="142" font-size="80" font-weight="800" letter-spacing="-3.5" fill="#F4F1E8">JAYJAY<tspan fill="#8BA8FF">TGG</tspan></text>
+      <text x="65" y="192" font-size="25" font-weight="400" fill="#D5D8DF">Independent software developer &amp; product builder</text>
+      <path d="M65 223H643" stroke="#373A42" stroke-width="1"/>
+      <text x="65" y="263" font-size="22" font-weight="700" fill="#F4F1E8">Just a human.</text>
+      <text x="65" y="294" font-size="19" fill="#A9B0BD">Building independently. Connecting intentionally.</text>
+    </g>
+  </g>
 </svg>
